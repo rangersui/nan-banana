@@ -1,0 +1,54 @@
+{
+  "name": "nan-banana",
+  "version": "1.0.0",
+  "description": "Organic banana, locally sourced from NaN. Zero dependencies. Zero purpose.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "require": "./index.js",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/index.test.js",
+    "prepack": "npm test"
+  },
+  "keywords": [
+    "banana",
+    "nan",
+    "meme",
+    "wat",
+    "coercion",
+    "organic",
+    "javascript",
+    "typeof-nan-is-number",
+    "behavior-art",
+    "zero-dependencies",
+    "potassium"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rangersui/nan-banana.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rangersui/nan-banana/issues"
+  },
+  "homepage": "https://github.com/rangersui/nan-banana#readme",
+  "engines": {
+    "node": ">=12.20"
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  }
+}
