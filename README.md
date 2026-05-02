@@ -25,7 +25,8 @@ Because JavaScript can do this:
 `.toLowerCase()` completes the harvest.
 
 The expression belongs to JavaScript folklore and was crystallized for many
-developers by Gary Bernhardt's WAT talk.
+developers by Gary Bernhardt's
+[WAT talk](https://www.destroyallsoftware.com/talks/wat).
 
 ## Install
 
