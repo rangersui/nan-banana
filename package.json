@@ -2,6 +2,7 @@
   "name": "nan-banana",
   "version": "1.0.0",
   "description": "Organic banana, locally sourced from NaN. Zero dependencies. Zero purpose.",
+  "type": "commonjs",
   "main": "index.js",
   "types": "index.d.ts",
   "exports": {
